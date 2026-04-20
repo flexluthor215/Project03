@@ -1,0 +1,217 @@
+/*
+  Warm multi-color design using red, orange, yellow, brown, and tan.
+  Each agency row has its own font style and color treatment for a more custom look.
+*/
+
+:root {
+  --cream: #fff4e6;
+  --tan: #d2a679;
+  --brown: #6f4e37;
+  --dark-brown: #3e2723;
+  --red: #b23a2f;
+  --orange: #d96c06;
+  --gold: #e0a106;
+  --light-yellow: #fff3c4;
+  --soft-orange: #ffe0b2;
+  --soft-red: #f7c6bf;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #fff8ef, #ffe8cc);
+  color: var(--dark-brown);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  background-color: var(--white);
+  color: var(--dark-brown);
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--red);
+  z-index: 1000;
+}
+
+.site-header {
+  background: linear-gradient(135deg, #b23a2f, #d96c06, #f2b632);
+  color: var(--white);
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 5px solid var(--brown);
+}
+
+.site-header h1 {
+  margin: 0 0 0.75rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-style: italic;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.intro {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.table-section h2 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--brown);
+  margin-bottom: 1rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background-color: var(--white);
+  padding: 1rem;
+  border: 3px solid var(--tan);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(62, 39, 35, 0.15);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--red);
+}
+
+th,
+td {
+  border: 1px solid #b98b62;
+  padding: 0.9rem;
+  vertical-align: top;
+}
+
+thead th {
+  background: linear-gradient(to right, #6f4e37, #8b5e3c);
+  color: var(--white);
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+tbody th {
+  text-align: left;
+}
+
+/* Agency 1: red + serif + bold/italic */
+.agency-one th,
+.agency-one td {
+  background-color: #fde2dd;
+  color: #7f1d1d;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.agency-one th {
+  background-color: #f4b6ae;
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* Agency 2: orange + sans-serif + uppercase emphasis */
+.agency-two th,
+.agency-two td {
+  background-color: #ffe8cc;
+  color: #9a3412;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.agency-two th {
+  background-color: #f7c58b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Agency 3: yellow/tan + monospace-ish distinct style */
+.agency-three th,
+.agency-three td {
+  background-color: #fff7cc;
+  color: #6b4f00;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.agency-three th {
+  background-color: #f2d675;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+a {
+  font-weight: bold;
+}
+
+.agency-one a {
+  color: #a61b1b;
+}
+
+.agency-two a {
+  color: #b45309;
+}
+
+.agency-three a {
+  color: #8a6d00;
+}
+
+a:hover,
+a:focus {
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.site-footer {
+  background: linear-gradient(to right, #6f4e37, #b23a2f, #d96c06);
+  color: var(--white);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+}
+
+.site-footer a {
+  color: #fff3c4;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: var(--white);
+}
+
+@media (max-width: 700px) {
+  .site-header h1 {
+    font-size: 1.55rem;
+  }
+
+  th,
+  td {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+}
